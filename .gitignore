@@ -1,0 +1,10 @@
+**/.venv
+pdf-cn-translate/outputs/*
+!pdf-cn-translate/outputs/.gitkeep
+**/.env
+.DS_Store
+/.vscode/
+.cache/
+.pytest_cache/
+__pycache__/
+*.pyc
